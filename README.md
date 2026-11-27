@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI?style=social" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI?style=flat-square&color=blue" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Lightweight-Web-Browser-Minimalist-UI?style=flat-square&color=emerald" alt="License" /></a>
@@ -65,7 +65,7 @@ Commercial, proprietary, and cloud-assisted minimalist web browsers, hosted head
 
 ## 💻 Open-Source Equivalents & Tools 💻
 
-Curated open-source lightweight web browsers, keyboard-driven navigation clients, low-RAM rendering engines, and terminal browsers—**sorted by GitHub Star count in descending order**:
+Curated open-source lightweight web browsers, keyboard-driven navigation clients, low-RAM rendering engines, and terminal browsers—**sorted by GitHub Stars_Count in descending order**:
 
 * **[Ladybird](https://github.com/LadybirdBrowser/ladybird)** [![Stars](https://img.shields.io/github/stars/LadybirdBrowser/ladybird?style=social&color=white)](https://github.com/LadybirdBrowser/ladybird/stargazers) - Independent C++ GUI web browser engineered completely from scratch with custom LibWeb and LibJS engines.
 * **[Zen Browser](https://github.com/zen-browser/desktop)** [![Stars](https://img.shields.io/github/stars/zen-browser/desktop?style=social&color=white)](https://github.com/zen-browser/desktop/stargazers) - Modern, privacy-first Firefox fork focused on sleek minimalism, vertical tabs, workspaces, and split-screen views.
